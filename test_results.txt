@@ -1,0 +1,3 @@
+PASS normal: 3,000 pickups; base counts 1,204, 965, 572, 206, 53; 24 hourly points.
+PASS edge: zero rows; message: Select at least one dispatch base.
+PASS midnight: 542 pickups; correct eight hours; heat layer generated.
